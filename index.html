@@ -1,41 +1,320 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js no-js-menu">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marble Hush, a marble sorting puzzle</title>
-<meta name="description" content="Tap, sort and fill the jars! 40 marble puzzles with no timers. Contains ads.">
-<link rel="icon" href="icon.png">
-<style>
-body { margin: 0; background: #eef0ff; color: #35306e; font: 17px/1.6 "Open Sans", system-ui, sans-serif; }
-main { max-width: 820px; margin: 0 auto; padding: 24px 20px 64px; }
-img { display: block; width: 100%; height: auto; border-radius: 16px; }
-h1 { font-size: 32px; line-height: 1.25; margin: 32px 0 8px; }
-h2 { font-size: 21px; margin: 32px 0 8px; }
-a { color: #4a3fa0; }
-.quiet { color: #655f95; }
-li { margin: 6px 0; }
-footer { margin-top: 48px; }
-</style>
+<title>Marble Hush: a calm marble sort puzzle for kids and adults</title>
+<meta name="description" content="Tap a tube and every marble flies to its jar. 120 calm sorting levels, no timers, a symbol for every colour. Free on Android, coming soon.">
+<link rel="canonical" href="https://bysaadstudios.github.io/">
+<meta name="theme-color" content="#2b5fe3">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Marble Hush">
+<meta property="og:title" content="Marble Hush: sort the marbles, close the jars">
+<meta property="og:description" content="A calm marble sorting puzzle for kids and grown-ups. 120 levels, no timers. Coming soon to Android.">
+<meta property="og:url" content="https://bysaadstudios.github.io/">
+<meta property="og:image" content="https://bysaadstudios.github.io/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pip, a smiling violet marble, with five glass marbles above the clouds">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="site.css">
+<script>document.documentElement.className = "js";</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Marble Hush",
+  "alternateName": "Marble Hush: Sorting Puzzle",
+  "description": "A calm marble sorting puzzle. Tap a glass tube and its front marble flies to the jar of its colour. 120 levels on a map of 12 places, no timers, a symbol for every colour.",
+  "url": "https://bysaadstudios.github.io/",
+  "image": "https://bysaadstudios.github.io/share.jpg",
+  "genre": ["Puzzle", "Casual"],
+  "gamePlatform": "Android",
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "playMode": "SinglePlayer",
+  "inLanguage": "en",
+  "contentRating": "Rated for all ages",
+  "trailer": {
+    "@type": "VideoObject",
+    "name": "Marble Hush: gameplay",
+    "description": "36 seconds of real Marble Hush gameplay.",
+    "thumbnailUrl": "https://bysaadstudios.github.io/trailer-poster.webp",
+    "contentUrl": "https://bysaadstudios.github.io/trailer.mp4",
+    "uploadDate": "2026-12-21",
+    "duration": "PT36S"
+  },
+  "author": { "@type": "Organization", "name": "Bysaad Studios", "email": "bysaadstudios@gmail.com", "url": "https://bysaadstudios.github.io/" },
+  "publisher": { "@type": "Organization", "name": "Bysaad Studios", "email": "bysaadstudios@gmail.com" }
+}
+</script>
 </head>
 <body>
-<main>
-<img src="marble-hush.png" width="1024" height="500" alt="Marble Hush: Pip, a smiling violet marble, with five glass marbles above the clouds">
-<h1>Marble Hush</h1>
-<p>Meet Pip and sort the marbles! Tap a glass tube, and its front marble flies to the jar of its colour. Three marbles close a jar.</p>
-<p class="quiet">Coming to Android.</p>
-<h2>What you get</h2>
-<ul>
-<li>40 levels, from a gentle first tap to a tricky finale</li>
-<li>No timers: think as long as you like</li>
-<li>A symbol for every colour, so you never rely on colour alone</li>
-<li>Play offline, with no account</li>
-<li>Now and then a small ad for a few seconds on the &ldquo;You did it!&rdquo; page, never during play</li>
-</ul>
-<footer>
-<p>Made by Bysaad Studios. Questions or problems: <a href="mailto:bysaadstudios@gmail.com">bysaadstudios@gmail.com</a></p>
-<p><a href="privacy.html">Privacy policy</a></p>
-</footer>
+<a class="skip" href="#main">Skip to the content</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="s-leaf" viewBox="0 0 24 24"><path fill="currentColor" d="M4 20C4 10 10 4 20 4c0 10-6 16-16 16z"/><path d="M5.5 18.5 14 10" stroke="rgba(0,0,0,.25)" stroke-width="1.6" stroke-linecap="round"/></symbol>
+  <symbol id="s-diamond" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5 20.5 12 12 21.5 3.5 12z"/></symbol>
+  <symbol id="s-drop" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5S5 10.6 5 15a7 7 0 0 0 14 0c0-4.4-7-12.5-7-12.5z"/></symbol>
+  <symbol id="s-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.5 2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5-4.8-4.6 6.6-.9z"/></symbol>
+  <symbol id="s-moon" viewBox="0 0 24 24"><path fill="currentColor" d="M15.5 2.8A9.5 9.5 0 1 0 21.4 18 7.6 7.6 0 0 1 15.5 2.8z"/></symbol>
+  <symbol id="s-flower" viewBox="0 0 24 24"><g fill="currentColor"><circle cx="12" cy="6.5" r="4"/><circle cx="17.3" cy="10.3" r="4"/><circle cx="15.3" cy="16.6" r="4"/><circle cx="8.7" cy="16.6" r="4"/><circle cx="6.7" cy="10.3" r="4"/></g><circle cx="12" cy="12" r="3" fill="rgba(255,255,255,.85)"/></symbol>
+  <symbol id="i-undo" viewBox="0 0 24 24"><path d="M9 14 4 9l5-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+  <symbol id="i-again" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.4-5.7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><path d="M20 4v5h-5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-magnet" viewBox="0 0 24 24"><path d="M6 4v8a6 6 0 0 0 12 0V4" fill="none" stroke="currentColor" stroke-width="4"/><path d="M4 5h4M16 5h4" stroke="#fff" stroke-width="3"/></symbol>
+  <symbol id="i-lift" viewBox="0 0 24 24"><path d="M12 20V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></symbol>
+  <symbol id="i-skip" viewBox="0 0 24 24"><path fill="currentColor" d="M3 6v12l8-6zm9 0v12l8-6z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4v16l14-8z"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-android" viewBox="0 0 24 24"><path fill="currentColor" d="M6 9h12v8a1.5 1.5 0 0 1-1.5 1.5H16V21a1.3 1.3 0 0 1-2.6 0v-2.5h-2.8V21A1.3 1.3 0 0 1 8 21v-2.5h-.5A1.5 1.5 0 0 1 6 17zM3.7 9a1.3 1.3 0 0 1 1.3 1.3v4.4a1.3 1.3 0 0 1-2.6 0v-4.4A1.3 1.3 0 0 1 3.7 9zm16.6 0a1.3 1.3 0 0 1 1.3 1.3v4.4a1.3 1.3 0 0 1-2.6 0v-4.4A1.3 1.3 0 0 1 20.3 9zM6 8a6 6 0 0 1 3.2-4.9L8.3 1.6l.6-.4 1 1.6a6.3 6.3 0 0 1 4.2 0l1-1.6.6.4-.9 1.5A6 6 0 0 1 18 8zm3.3-2.6a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6zm5.4 0a.8.8 0 1 0 0 1.6.8.8 0 0 0 0-1.6z"/></symbol>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top"><img src="icon-128.webp" width="44" height="44" alt=""> Marble Hush</a>
+    <nav aria-label="Main">
+      <button class="toy white small-toy menu-button" type="button" aria-expanded="false" aria-controls="menu"><svg aria-hidden="true"><use href="#i-menu"/></svg>Menu</button>
+      <ul class="menu" id="menu">
+        <li><a href="#how">How to play</a></li>
+        <li><a href="#places">Places</a></li>
+        <li><a href="#trailer">Trailer</a></li>
+        <li><a href="#parents">For parents</a></li>
+        <li><a href="#faq">Questions</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <h1 id="hero-title">Sort the marbles, close the jars</h1>
+      <p class="lead">A calm marble puzzle for kids and grown-ups. Tap a glass tube and its front marble flies home to the jar of its colour. 120 levels, no timers, and a symbol on every colour.</p>
+      <div class="hero-actions">
+        <a class="toy" href="#faq-when" aria-disabled="true" id="store-button"><svg aria-hidden="true"><use href="#i-android"/></svg>Google Play: coming soon</a>
+        <p class="store-note">Free for Android. The download button goes here the day the game is out.</p>
+      </div>
+    </div>
+    <div class="hero-board">
+      <div class="phone">
+        <div class="screen">
+          <img class="fallback" src="play-720.webp" srcset="play-360.webp 360w, play-720.webp 720w" sizes="(max-width: 960px) 360px, 400px" width="720" height="1280" alt="A level of Marble Hush: three jars at the top, the tray of five slots, and six glass tubes full of marbles" fetchpriority="high">
+          <div class="game" id="game" aria-label="A playable level of Marble Hush" role="group">
+            <div class="g-head">
+              <span class="g-level" id="g-level">Level 1</span>
+              <div class="g-btns">
+                <button class="g-icon" type="button" id="g-undo" aria-label="Undo the last move" disabled><svg aria-hidden="true"><use href="#i-undo"/></svg></button>
+                <button class="g-icon" type="button" id="g-restart" aria-label="Start this level again"><svg aria-hidden="true"><use href="#i-again"/></svg></button>
+              </div>
+            </div>
+            <div class="g-jars" id="g-jars" aria-label="Jars"></div>
+            <div class="g-tray" id="g-tray" aria-label="Tray"></div>
+            <div class="g-tubes" id="g-tubes"></div>
+            <p class="g-note" id="g-note" aria-live="polite">Tap a tube. Its top marble flies to its jar.</p>
+            <div class="g-over" id="g-over" hidden>
+              <div class="g-card" role="dialog" aria-modal="false" aria-labelledby="g-over-title">
+                <svg class="pip" viewBox="0 0 100 100" aria-hidden="true">
+                  <defs><radialGradient id="pipg" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#b99bff"/><stop offset=".55" stop-color="#7b4fd6"/><stop offset="1" stop-color="#4b2a9e"/></radialGradient></defs>
+                  <path d="M50 14c4-8 14-10 20-6-6 1-10 5-12 10z" fill="#3fb45f"/>
+                  <circle cx="50" cy="56" r="38" fill="url(#pipg)"/>
+                  <ellipse cx="36" cy="38" rx="9" ry="6" fill="#fff" opacity=".7"/>
+                  <path d="M37 54q3-5 6 0M57 54q3-5 6 0" stroke="#2a1a5e" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+                  <path d="M41 63q9 10 18 0z" fill="#2a1a5e"/>
+                  <circle cx="31" cy="64" r="4.5" fill="#ff8fbf" opacity=".8"/><circle cx="69" cy="64" r="4.5" fill="#ff8fbf" opacity=".8"/>
+                </svg>
+                <h3 id="g-over-title">You did it!</h3>
+                <p id="g-over-text">Every jar is closed.</p>
+                <button class="toy blue" type="button" id="g-over-button">Next level</button>
+                <button class="toy white" type="button" id="g-over-alt" hidden style="margin-top:14px">Start again</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="board-caption">Try it: this is the real rule set, right here.</p>
+    </div>
+  </div>
+  <div class="clouds" aria-hidden="true"></div>
+</section>
+
+<section class="band how" id="how" aria-labelledby="how-title">
+  <div class="wrap">
+    <div class="how-grid">
+      <div class="how-intro">
+        <h2 id="how-title">How to play</h2>
+        <p class="lead">One tap is the whole control. Small hands can play it, and grown-ups still have to think.</p>
+      </div>
+      <ol class="steps">
+        <li><div><h3>Tap a tube</h3><p>Its front marble flies to the jar with the same colour and symbol.</p></div></li>
+        <li><div><h3>No jar yet? It waits in the tray</h3><p>The tray has five slots. When its jar shows up, the marble hops in by itself. If the tray fills up, the level is lost, so plan a little.</p></div></li>
+        <li><div><h3>Three marbles close a jar</h3><p>The lid pops on and the next jar slides in. Clear every marble to win the level.</p></div></li>
+      </ol>
+    </div>
+    <div class="helpers">
+      <div class="helpers-text">
+        <h2>Stuck? Ask a helper</h2>
+        <p>The first time a helper appears, Pip shows you what it does, and your first try is free. More helpers come as a gift every 5 levels and as rewards for goals.</p>
+      </div>
+      <ul class="helper-list">
+        <li><span class="h-dot" style="--face:#3f78f2;--foot:#1d46b8"><svg aria-hidden="true"><use href="#i-undo"/></svg></span><div><b>Undo</b><span>Takes back your last move.</span></div></li>
+        <li><span class="h-dot" style="--face:#e23b4a;--foot:#a51f2e"><svg aria-hidden="true"><use href="#i-magnet"/></svg></span><div><b>Magnet</b><span>Fills your emptiest jar at once.</span></div></li>
+        <li><span class="h-dot" style="--face:#2fa84f;--foot:#1d7535"><svg aria-hidden="true"><use href="#i-lift"/></svg></span><div><b>Lift</b><span>Brings useful marbles to the front of the tubes.</span></div></li>
+        <li><span class="h-dot" style="--face:#7b4fd6;--foot:#5130a0"><svg aria-hidden="true"><use href="#i-plus"/></svg></span><div><b>Slot</b><span>Gives your tray one more space.</span></div></li>
+        <li><span class="h-dot" style="--face:#e8559b;--foot:#b02f6c"><svg aria-hidden="true"><use href="#i-skip"/></svg></span><div><b>Skip</b><span>Moves you on to the next level. You can win this one later.</span></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band places" id="places" aria-labelledby="places-title">
+  <div class="wrap places-grid">
+    <div class="places-text">
+      <h2 id="places-title">12 places to explore</h2>
+      <p class="lead">The levels sit on a map, ten to a place. The tenth is a hard level with its own sky. Beat it, a mega chest opens, and the clouds clear over the next place.</p>
+      <ul class="place-tabs" role="tablist" aria-label="Places on the map" id="place-tabs">
+        <li><button role="tab" type="button" aria-selected="true" aria-controls="place-panel" data-place="0">Sunny Meadow</button></li>
+        <li><button role="tab" type="button" aria-selected="false" aria-controls="place-panel" data-place="1">Candy Coast</button></li>
+        <li><button role="tab" type="button" aria-selected="false" aria-controls="place-panel" data-place="2">Bubble Bay</button></li>
+        <li><button role="tab" type="button" aria-selected="false" aria-controls="place-panel" data-place="3">Starry Night</button></li>
+        <li><button role="tab" type="button" aria-selected="false" aria-controls="place-panel" data-place="4">Berry Woods</button></li>
+        <li><button role="tab" type="button" aria-selected="false" aria-controls="place-panel" data-place="5">Honey Dunes</button></li>
+        <li><button role="tab" type="button" aria-selected="false" aria-controls="place-panel" data-place="6">Coral Reef</button></li>
+        <li><button role="tab" type="button" aria-selected="false" aria-controls="place-panel" data-place="7">Snowy Peaks</button></li>
+        <li><button role="tab" type="button" aria-selected="false" aria-controls="place-panel" data-place="8">Lantern Town</button></li>
+        <li><button role="tab" type="button" aria-selected="false" aria-controls="place-panel" data-place="9">Jelly Jungle</button></li>
+        <li><button role="tab" type="button" aria-selected="false" aria-controls="place-panel" data-place="10">Cloud Castle</button></li>
+        <li><button role="tab" type="button" aria-selected="false" aria-controls="place-panel" data-place="11">Moon Garden</button></li>
+      </ul>
+    </div>
+    <div class="place-panel" id="place-panel" role="tabpanel" aria-live="polite">
+      <div class="place-name" id="place-name" aria-hidden="true">Sunny Meadow</div>
+      <div class="place-card" id="place-card">
+        <img src="map-360.webp" srcset="map-360.webp 360w, map-720.webp 720w" sizes="220px" width="360" height="640" alt="The level map in the game: numbered stops along a path, with clouds above the next place" loading="lazy" id="place-img">
+        <div>
+          <h3 id="place-title">Sunny Meadow</h3>
+          <p id="place-levels">Levels 1 to 10</p>
+          <p class="small" id="place-hard" style="color:inherit">Level 10 is the hard level. Win it to open the mega chest.</p>
+          <div class="levels-row" id="levels-row" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band trailer" id="trailer" aria-labelledby="trailer-title">
+  <div class="wrap trailer-grid">
+    <div class="trailer-text">
+      <h2 id="trailer-title">36 seconds of real play</h2>
+      <p class="lead">Recorded from the game itself, no mock-ups. Watch marbles find their jars, a double close, the Magnet, and the treasure at the end of a place.</p>
+      <p class="small" style="color:#b9c6f5">The video has sound. It only starts when you press play.</p>
+    </div>
+    <div class="video-box">
+      <video id="trailer-video" controls preload="none" playsinline poster="trailer-poster.webp" width="720" height="1280">
+        <source src="trailer.mp4" type="video/mp4">
+        <a href="trailer.mp4">Download the trailer (MP4, 2.8 MB)</a>
+      </video>
+      <button class="play-big" type="button" id="play-big" aria-label="Play the trailer" hidden><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+    </div>
+  </div>
+</section>
+
+<section class="band screens" id="screens" aria-labelledby="screens-title">
+  <div class="wrap screens-head">
+    <div>
+      <h2 id="screens-title">Screens from the game</h2>
+      <p class="lead" style="margin:0">Tap a picture to see it big.</p>
+    </div>
+    <div class="rail-controls">
+      <button class="toy white small-toy" type="button" id="rail-prev" aria-label="Scroll to earlier screens" aria-controls="rail"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+      <button class="toy white small-toy" type="button" id="rail-next" aria-label="Scroll to later screens" aria-controls="rail"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+    </div>
+  </div>
+  <ul class="rail" id="rail">
+    <li><figure><button type="button" data-full="play-720.webp"><img src="play-360.webp" width="360" height="640" loading="lazy" alt="A level in play: jars, tray and tubes of shiny marbles"><figcaption>Every marble has a jar</figcaption></button></figure></li>
+    <li><figure><button type="button" data-full="lesson-720.webp"><img src="lesson-360.webp" width="360" height="640" loading="lazy" alt="A helper lesson: the game points at the Magnet and explains it"><figcaption>Free lessons for every helper</figcaption></button></figure></li>
+    <li><figure><button type="button" data-full="map-720.webp"><img src="map-360.webp" width="360" height="640" loading="lazy" alt="The level map with a path of numbered stops"><figcaption>A map of 12 places</figcaption></button></figure></li>
+    <li><figure><button type="button" data-full="hard-level-720.webp"><img src="hard-level-360.webp" width="360" height="640" loading="lazy" alt="A hard level with its own evening sky and a crown sign"><figcaption>Hard levels have their own sky</figcaption></button></figure></li>
+    <li><figure><button type="button" data-full="chest-720.webp"><img src="chest-360.webp" width="360" height="640" loading="lazy" alt="A treasure chest opens with coins and helpers after a hard level"><figcaption>A mega chest for every place</figcaption></button></figure></li>
+    <li><figure><button type="button" data-full="clouds-720.webp"><img src="clouds-360.webp" width="360" height="640" loading="lazy" alt="Clouds covering the next place on the map until the hard level is won"><figcaption>Clouds hide what comes next</figcaption></button></figure></li>
+  </ul>
+  <dialog class="lightbox" id="lightbox" aria-label="Screen from the game">
+    <div class="lb-inner">
+      <button class="toy white small-toy lb-nav" type="button" id="lb-prev" aria-label="Previous screen"><svg aria-hidden="true"><use href="#i-left"/></svg></button>
+      <figure><img id="lb-img" src="play-720.webp" width="720" height="1280" alt=""><figcaption id="lb-cap"></figcaption></figure>
+      <button class="toy white small-toy lb-nav" type="button" id="lb-next" aria-label="Next screen"><svg aria-hidden="true"><use href="#i-right"/></svg></button>
+    </div>
+    <button class="toy white small-toy lb-close" type="button" id="lb-close" aria-label="Close"><svg aria-hidden="true"><use href="#i-close"/></svg></button>
+  </dialog>
+</section>
+
+<section class="band parents" id="parents" aria-labelledby="parents-title">
+  <div class="wrap parents-grid">
+    <div class="parents-intro">
+      <h2 id="parents-title">For parents</h2>
+      <p class="lead">Marble Hush is made for children and adults alike, so the game treats every player as a child. Here is exactly what is inside.</p>
+      <p><a href="privacy.html">Read the full privacy policy</a></p>
+    </div>
+    <dl class="facts">
+      <div><dt>Ads, and where they show</dt><dd>Now and then a small ad shows for a few seconds at the bottom of the &ldquo;You did it!&rdquo; page, never during play. You can also choose to watch an ad for a reward. Every level can be won without them.</dd></div>
+      <div><dt>Child-safe ad settings</dt><dd>Every ad request is marked as directed to children: no personalised ads, no advertising ID, and only ads rated for general audiences.</dd></div>
+      <div><dt>No purchases</dt><dd>Coins and helpers can't be bought with real money and have no cash value. Nothing in the game asks for payment.</dd></div>
+      <div><dt>No account, no sign-in</dt><dd>Progress stays on the phone. We don't ask for a name, email, age or location.</dd></div>
+      <div><dt>Works offline</dt><dd>Every level plays without internet. Offline there are no ads at all.</dd></div>
+      <div><dt>Easy on the eyes</dt><dd>No timers and no flashing. Each colour has its own symbol, so colour-blind players can sort too.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="band faq" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div class="faq-intro">
+      <h2 id="faq-title">Questions</h2>
+      <p>Something else? Write to <a href="mailto:bysaadstudios@gmail.com">bysaadstudios@gmail.com</a>. A real person reads every email.</p>
+    </div>
+    <div class="faq-list">
+      <details id="faq-when"><summary>When can I download it?</summary><div><p>Marble Hush is being tested now and will come to Google Play first, then Huawei AppGallery. We don't have a date yet, so we won't promise one. The button at the top of this page will lead to the store on release day.</p></div></details>
+      <details><summary>Is it free?</summary><div><p>Yes. The game costs nothing and has no in-app purchases. It is paid for by the ads described in the <a href="#parents">For parents</a> section.</p></div></details>
+      <details><summary>Which phones does it run on?</summary><div><p>Android phones and tablets. There is no iPhone version.</p></div></details>
+      <details><summary>Does it need the internet?</summary><div><p>No. All 120 levels play offline. Ads and ad rewards only work when you're online.</p></div></details>
+      <details><summary>Can a level be impossible?</summary><div><p>No. Every level was checked by a computer to make sure it can be won with the normal five-slot tray, without helpers. Hard levels just need a little more planning.</p></div></details>
+      <details><summary>What data does the game collect?</summary><div><p>The game itself stores your progress only on your phone. The ad partner receives basic technical information needed to show an ad, with every request marked as child-directed. The <a href="privacy.html">privacy policy</a> lists it in full.</p></div></details>
+      <details><summary>Does this website use cookies?</summary><div><p>No. This site has no cookies, no tracking and no outside scripts. It only loads its own pictures and video.</p></div></details>
+      <details><summary>Who made Marble Hush?</summary><div><p>Bysaad Studios, a one-person studio from Pakistan making bright, fair games for Android.</p></div></details>
+    </div>
+  </div>
+</section>
 </main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="footer-main">
+      <h2>See you on the map</h2>
+      <p>Marble Hush is coming to Android. Until then, beat the two levels at the top of this page.</p>
+      <a class="toy" href="#top">Play the levels again</a>
+    </div>
+    <ul class="footer-links">
+      <li><a href="mailto:bysaadstudios@gmail.com">bysaadstudios@gmail.com</a></li>
+      <li><a href="privacy.html">Privacy policy</a></li>
+      <li><a href="#faq">Questions</a></li>
+    </ul>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>&copy; 2026 Bysaad Studios. Made in Pakistan.</span>
+    <span>No cookies, no tracking.</span>
+  </div>
+  <div class="footer-word" aria-hidden="true">Marble Hush</div>
+</footer>
+
+<script src="site.js" defer></script>
 </body>
 </html>
