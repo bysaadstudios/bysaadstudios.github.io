@@ -4,59 +4,245 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Marble Hush privacy policy</title>
+<title>Privacy Policy | Marble Hush</title>
+<meta name="description" content="The Privacy Policy of Marble Hush, a mobile game published by Bysaad Studios: what information is processed, by whom, for what purposes, and the rights available to you.">
+<link rel="canonical" href="https://bysaadstudios.github.io/privacy.html">
+<meta name="theme-color" content="#0f2a78">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="favicon-48.png" sizes="48x48" type="image/png">
+<link rel="icon" href="icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="site.css">
 <style>
-body { margin: 0; background: #0b0e22; color: #eef2ff; font: 17px/1.6 "Open Sans", system-ui, sans-serif; }
-main { max-width: 680px; margin: 0 auto; padding: 40px 20px 64px; }
-h1 { font-size: 32px; line-height: 1.25; margin: 0 0 8px; }
-h2 { font-size: 21px; margin: 36px 0 8px; }
-a { color: #a9bbff; }
-.quiet { color: #a8b3dc; }
-li { margin: 6px 0; }
+html { scroll-padding-top: 24px; }
+.top { position: static; background: var(--sky-ink); }
+.back { color: #fff; font-weight: 700; font-size: 16px; padding: 10px 0; }
+.title { background: var(--sky-ink); color: #fff; padding: 44px 0 64px; }
+.title h1 { font-size: clamp(40px, 6vw, 68px); }
+.title p { color: #d7defc; max-width: 38em; font-size: 19px; margin: 18px 0 0; }
+.dates { display: flex; flex-wrap: wrap; gap: 10px 44px; margin: 30px 0 0; }
+.dates dt { color: #b9c6f5; font-size: 14px; }
+.dates dd { margin: 2px 0 0; font-weight: 700; }
+.dates a { color: #fff; }
+.policy { display: grid; grid-template-columns: 250px minmax(0, 720px); gap: 72px; padding-block: 64px 96px; }
+.contents { align-self: start; position: sticky; top: 24px; font-size: 15px; }
+.contents h2 { font-size: 16px; letter-spacing: 0; margin-bottom: 10px; }
+.contents ol { margin: 0; padding: 0; list-style: none; counter-reset: c; }
+.contents li { counter-increment: c; }
+.contents a { display: grid; grid-template-columns: 26px 1fr; padding: 7px 0; text-decoration: none; color: var(--ink-soft); line-height: 1.35; }
+.contents a::before { content: counter(c) "."; }
+.contents a:hover { color: var(--sky-deep); text-decoration: underline; }
+.text { counter-reset: s; }
+.text section { counter-increment: s; padding-bottom: 40px; }
+.text section + section { border-top: 1px solid var(--line); padding-top: 36px; }
+.text h2 { font-size: 27px; line-height: 1.2; font-weight: 800; margin-bottom: 14px; color: var(--sky-ink); }
+.text h2::before { content: counter(s) ". "; }
+.text h3 { font-size: 18px; margin: 24px 0 6px; }
+.text ul { margin: 0 0 1em; padding-left: 22px; }
+.text li { margin: 8px 0; }
+.text a { color: var(--sky-deep); font-weight: 600; overflow-wrap: anywhere; }
+.text p:last-child, .text ul:last-child { margin-bottom: 0; }
+.scroller { overflow-x: auto; margin: 0 0 1em; }
+table { border-collapse: collapse; width: 100%; font-size: 16px; line-height: 1.45; }
+caption { text-align: left; font-weight: 700; padding-bottom: 8px; }
+th, td { text-align: left; vertical-align: top; padding: 12px 18px 12px 0; border-bottom: 1px solid var(--line); }
+thead th { border-bottom: 2px solid var(--sky-ink); font-size: 15px; }
+tbody th { font-weight: 700; width: 34%; }
+address { font-style: normal; }
+.end { background: var(--sky-ink); color: #d7defc; padding: 28px 0; font-size: 15px; }
+.end .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 28px; }
+.end a { color: #fff; }
+@media (max-width: 960px) {
+  .policy { grid-template-columns: minmax(0, 1fr); gap: 36px; padding-block: 40px 64px; }
+  .contents { position: static; border-bottom: 1px solid var(--line); padding-bottom: 24px; }
+}
+@media (max-width: 560px) {
+  .title { padding: 28px 0 44px; }
+  .brand { white-space: nowrap; }
+  .back { font-size: 0; } .back::after { content: "Website"; font-size: 16px; }
+  .text h2 { font-size: 24px; }
+  table, tbody, tr, th, td { display: block; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  tbody th { width: auto; border: 0; padding: 14px 0 2px; }
+  td { padding: 0 0 14px; }
+}
+@media print { .top, .contents, .end { display: none; } .title { background: none; color: #000; padding: 0; } .title p, .dates dt { color: #000; } .policy { display: block; padding: 0; } }
 </style>
 </head>
 <body>
-<main>
-<h1>Marble Hush privacy policy</h1>
-<p class="quiet">Last updated: 22 December 2026</p>
-<p>Marble Hush is published by Bysaad Studios, an individual developer in Pakistan. Contact: <a href="mailto:bysaadstudios@gmail.com">bysaadstudios@gmail.com</a>.</p>
+<a class="skip" href="#policy">Skip to the policy</a>
 
-<h2>In short</h2>
-<ul>
-<li>Marble Hush has no accounts, and the game does not ask for your name or email.</li>
-<li>Your progress is saved on your phone only.</li>
-<li>The game is for children and adults. It does not ask for an age. All players get the privacy settings for children.</li>
-<li>The game shows a small ad for a few seconds on the page after some won levels, and ads that you can choose to watch for a reward. Google collects some data to prepare and show ads. The game asks for no personalised ads.</li>
-</ul>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="icon-128.webp" width="44" height="44" alt=""> Marble Hush</a>
+    <a class="back" href="./" aria-label="Return to the website">Return to the website</a>
+  </div>
+</header>
 
-<h2>What stays on your phone</h2>
-<p>The game saves your level, coins, settings, the number of ads shown today, and the power-ups and looks you own. We do not receive this file. Deleting the game or its data deletes it from your phone.</p>
+<div class="title">
+  <div class="wrap">
+    <h1>Privacy Policy</h1>
+    <p>This Privacy Policy explains how information is processed in connection with the mobile game Marble Hush and its website, and describes the rights available to you.</p>
+    <dl class="dates">
+      <div><dt>Effective date</dt><dd>22 December 2026</dd></div>
+      <div><dt>Publisher</dt><dd>Bysaad Studios</dd></div>
+      <div><dt>Contact</dt><dd><a href="mailto:bysaadstudios@gmail.com">bysaadstudios@gmail.com</a></dd></div>
+    </dl>
+  </div>
+</div>
 
-<h2>What we collect ourselves</h2>
-<p>The game sends nothing to us. We do not use analytics or crash-reporting services. If you write to us, we receive your email address and your message, and use them only to answer you.</p>
+<main class="wrap policy" id="policy">
+  <nav class="contents" aria-labelledby="contents-title">
+    <h2 id="contents-title">Contents</h2>
+    <ol>
+      <li><a href="#scope">Introduction and scope</a></li>
+      <li><a href="#summary">Summary</a></li>
+      <li><a href="#device">Information stored on your device</a></li>
+      <li><a href="#publisher">Information we receive</a></li>
+      <li><a href="#advertising">Advertising and third-party processing</a></li>
+      <li><a href="#children">Children&rsquo;s privacy</a></li>
+      <li><a href="#retention">Retention and deletion</a></li>
+      <li><a href="#transfers">International processing</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#choices">Your choices</a></li>
+      <li><a href="#rights">Your rights</a></li>
+      <li><a href="#website">This website</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ol>
+  </nav>
 
-<h2>Ads</h2>
-<p>This version of the game is offered on Google Play, in the Samsung Galaxy Store and in Xiaomi GetApps. It uses the same Google AdMob ads and the same settings in all three.</p>
-<p>The game uses Google AdMob. Google receives data from your phone when it prepares, loads and shows ads. The game prepares an ad in advance, so this can happen even if you never watch one. You can close the small ad on the win page with its round close button.</p>
-<p>The game tells Google to treat every player as a child. Google then does not use personalised ads. The game asks only for ads rated for general audiences, and it does not have permission to read the Android advertising ID.</p>
-<p>Google says its ad software collects the device's IP address (which can show a rough location), how you interact with the app and the ads, diagnostic data such as crash logs and performance, and identifiers such as an app set ID. Google uses this for advertising, analytics and fraud prevention. See <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+  <div class="text">
+    <section id="scope">
+      <h2>Introduction and scope</h2>
+      <p>Marble Hush (the &ldquo;Game&rdquo;) is published by Bysaad Studios, an individual developer established in Pakistan (&ldquo;we&rdquo;, &ldquo;us&rdquo; or &ldquo;our&rdquo;).</p>
+      <p>This policy applies to the version of the Game distributed through Google Play, the Samsung Galaxy Store and Xiaomi GetApps, and to the website bysaadstudios.github.io. The same advertising provider and the same privacy settings are used in each of these stores.</p>
+    </section>
 
-<h2>Your choices</h2>
-<ul>
-<li><strong>Ads for a reward:</strong> you never have to watch one. Every level can be finished without them.</li>
-<li><strong>Change your choice:</strong> if Google's form asked you about your data, open Settings and then Privacy choices to change your answer.</li>
-<li><strong>Play offline:</strong> the game works without an internet connection. No ads are shown then.</li>
-</ul>
+    <section id="summary">
+      <h2>Summary</h2>
+      <ul>
+        <li>The Game does not require an account and does not request your name, email address, age or location.</li>
+        <li>Game progress is stored solely on your device and is not transmitted to us.</li>
+        <li>The Game displays advertisements supplied by Google AdMob, which processes certain technical information for that purpose.</li>
+        <li>Every player is treated as a child for advertising purposes. Personalised advertising is not requested.</li>
+        <li>The Game does not offer purchases with real money.</li>
+      </ul>
+    </section>
 
-<h2>Your rights</h2>
-<p>Depending on where you live, you may have the right to see, correct, delete or move your data, to object to its use, and to withdraw consent. The game gives us no data about you. If you have written to us, you can ask us to delete your messages. For data held by Google, use the contact details in Google's policy. You can also complain to your local data protection authority.</p>
+    <section id="device">
+      <h2>Information stored on your device</h2>
+      <p>The Game stores the following information locally so that it can function: level progress, coin balance, settings, power-ups and visual items obtained, and the number of advertisements displayed on the current day.</p>
+      <p>We do not have access to this information.</p>
+    </section>
 
-<h2>Children and parents</h2>
-<p>Marble Hush is suitable for children and adults. It has no accounts, no chat, no links to social media and nothing to buy with real money. The coins in the game are only earned by playing or by watching an optional ad.</p>
-<p>We do not receive personal data from the game, whoever plays it. Google receives the data described under Ads. If you are a parent or guardian and have a question, write to us.</p>
+    <section id="publisher">
+      <h2>Information we receive</h2>
+      <p>The Game does not transmit information to us. We do not operate analytics or crash-reporting services within the Game.</p>
+      <p>If you contact us by email, we receive your email address and the content of your message. This information is used solely to respond to your enquiry.</p>
+    </section>
 
-<h2>Changes</h2>
-<p>If we change this policy, we change the date at the top.</p>
+    <section id="advertising">
+      <h2>Advertising and third-party processing</h2>
+      <p>The Game is supported by advertising provided by Google AdMob, a service of Google. Two forms of advertisement are used:</p>
+      <ul>
+        <li><strong>Display advertisements:</strong> a small advertisement may appear for a limited time on the results page after certain completed levels. It may be dismissed by means of its close button.</li>
+        <li><strong>Rewarded advertisements:</strong> an advertisement that is shown only when you choose to view it in exchange for an in-game benefit.</li>
+      </ul>
+      <p>Advertisements are requested in advance. Information may therefore be processed by Google when the Game is connected to the internet, even if no advertisement is viewed.</p>
+      <h3>Information processed by Google</h3>
+      <p>According to Google, its advertising software collects and shares the following categories of information automatically:</p>
+      <div class="scroller">
+        <table>
+          <thead><tr><th scope="col">Category</th><th scope="col">Description</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">IP address</th><td>May be used to estimate the general location of a device.</td></tr>
+            <tr><th scope="row">Interactions</th><td>Interactions with the Game and with advertisements, such as launches, taps and video views.</td></tr>
+            <tr><th scope="row">Diagnostic information</th><td>Information on the performance of the Game and the advertising software, including crash logs.</td></tr>
+            <tr><th scope="row">Device identifiers</th><td>Identifiers such as the app set ID. The Game does not hold the permission required to access the Android advertising ID.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p>Google states that this information is used for advertising, analytics and fraud prevention, and that it is encrypted in transit. Google&rsquo;s processing is governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+      <h3>Advertising settings applied by the Game</h3>
+      <ul>
+        <li>All advertising requests are designated for child-directed treatment.</li>
+        <li>Personalised advertising is not requested.</li>
+        <li>Only advertisements rated as suitable for general audiences are requested.</li>
+      </ul>
+    </section>
+
+    <section id="children">
+      <h2>Children&rsquo;s privacy</h2>
+      <p>The Game is intended for both children and adults. Because it does not request the age of its players, the protective settings described in this policy are applied to every player.</p>
+      <p>The Game contains no user accounts, communication features, social media links or purchases with real money. Coins are earned through play or by choosing to view a rewarded advertisement, and have no monetary value.</p>
+      <p>We do not receive personal information from any player through the Game. The information processed by Google is described in the section on advertising above. Parents and guardians may contact us at any time with questions or concerns. If you believe that a child has sent us personal information by email, please notify us and we will delete it.</p>
+    </section>
+
+    <section id="retention">
+      <h2>Retention and deletion</h2>
+      <ul>
+        <li><strong>Information on your device</strong> is retained until you clear the data of the Game or uninstall it.</li>
+        <li><strong>Email correspondence</strong> is retained only for as long as is necessary to address your enquiry, and is deleted earlier upon request.</li>
+        <li><strong>Information processed by Google</strong> is retained in accordance with Google&rsquo;s own policies.</li>
+      </ul>
+    </section>
+
+    <section id="transfers">
+      <h2>International processing</h2>
+      <p>We are established in Pakistan, and correspondence sent to us is accessed there. Google may process information in countries other than your own. Details of the safeguards applied by Google are available in the Google Privacy Policy.</p>
+    </section>
+
+    <section id="security">
+      <h2>Security</h2>
+      <p>We limit the information available to us by not collecting information through the Game. No method of electronic storage or transmission is entirely secure, and absolute security cannot be guaranteed.</p>
+    </section>
+
+    <section id="choices">
+      <h2>Your choices</h2>
+      <ul>
+        <li><strong>Rewarded advertisements are optional.</strong> Every level can be completed without viewing one.</li>
+        <li><strong>Offline play.</strong> The Game can be played without an internet connection, in which case no advertisements are displayed.</li>
+        <li><strong>Privacy choices.</strong> Where Google has presented a privacy form to you, your selection can be changed in the Game under Settings, Privacy choices.</li>
+      </ul>
+    </section>
+
+    <section id="rights">
+      <h2>Your rights</h2>
+      <p>Depending on your place of residence, applicable law may entitle you to:</p>
+      <ul>
+        <li>request access to, or a copy of, your personal information;</li>
+        <li>request the correction or deletion of your personal information;</li>
+        <li>object to, or request the restriction of, its processing;</li>
+        <li>withdraw consent, where processing is based on consent; and</li>
+        <li>lodge a complaint with the competent data protection authority.</li>
+      </ul>
+      <p>As we do not receive information through the Game, requests addressed to us can relate only to email correspondence. To submit such a request, please use the contact details below. Requests concerning information held by Google should be directed to Google.</p>
+    </section>
+
+    <section id="website">
+      <h2>This website</h2>
+      <p>This website does not use cookies, analytics or third-party scripts. It is hosted by GitHub Pages, and GitHub logs and stores the IP addresses of visitors for security purposes. Further information is available in the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</p>
+    </section>
+
+    <section id="changes">
+      <h2>Changes to this policy</h2>
+      <p>This policy may be amended to reflect changes to the Game or to applicable requirements. The current version is always published on this page, and the effective date is revised accordingly.</p>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Questions, requests and complaints regarding this policy may be addressed to:</p>
+      <address><strong>Bysaad Studios</strong><br>Pakistan<br><a href="mailto:bysaadstudios@gmail.com">bysaadstudios@gmail.com</a></address>
+    </section>
+  </div>
 </main>
+
+<footer class="end">
+  <div class="wrap">
+    <span>&copy; 2026 Bysaad Studios</span>
+    <a href="./">Marble Hush website</a>
+  </div>
+</footer>
 </body>
 </html>
