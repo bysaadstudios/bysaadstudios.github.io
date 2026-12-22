@@ -304,6 +304,9 @@
     $("place-title").textContent = p[0];
     $("place-levels").textContent = "Levels " + first + " to " + last;
     $("place-hard").textContent = "Level " + last + " is the hard level. Win it to open the mega chest" + (n < 11 ? " and clear the clouds over " + PLACES[n + 1][0] + "." : ".");
+    var picture = $("place-img");
+    picture.src = "place-" + (n < 9 ? "0" : "") + (n + 1) + "-360.webp";
+    picture.alt = p[0] + " on the level map in the game";
     var row = "";
     for (var l = first; l <= last; l++) row += "<span" + (l === last ? ' class="hard"' : "") + ">" + l + "</span>";
     $("levels-row").innerHTML = row;
